@@ -174,12 +174,11 @@ uptodown-dlurl = "https://pinterest.en.uptodown.com/android"
 enable-update-checks = false
 
 [Twitter]
-enabled = false
 app-name = "Twitter"
 pkg-name = "com.twitter.android"
 patches-source = "crimera/piko"
+patches-version = "dev"
 rv-brand = "Piko"
-patcher-args = "-f --continue-on-error"
 build-mode = "apk"
 arch = "arm64-v8a"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
