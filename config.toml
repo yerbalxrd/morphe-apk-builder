@@ -1,46 +1,159 @@
-enable-module-update = true # set this to false if you do not want to receive updates for the module
+enable-module-update = false
 parallel-jobs = 1
+remove-rv-integrations-checks = false
 
-# add 'enabled = false' for not patching a specific app or remove it from the config
-# see https://github.com/j-hc/revanced-magisk-module/blob/main/CONFIG.md for more detailed explanations
+patches-source = "MorpheApp/morphe-patches"
+cli-source = "MorpheApp/morphe-cli"
+rv-brand = "Morphe"
 
-# you can use rvmm-config-gen to generate a config
-
-[YouTube-Morphe]
+[YouTube]
 app-name = "YouTube"
-build-mode = "both"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
-enable-update-checks = true
-
-[Music-Morphe]
-app-name = "Music"
-build-mode = "both"
-arch = "both"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
-enable-update-checks = true
-
-[Reddit-Morphe]
-app-name = "Reddit"
+pkg-name = "com.google.android.youtube"
 build-mode = "apk"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
-dpi = "120-640dpi"
-enable-update-checks = true
+arch = "all"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+enable-update-checks = false
 
-[GooglePhotos]
-build-mode = "both"
+[YouTube-Music]
+app-name = "YouTube-Music"
+pkg-name = "com.google.android.apps.youtube.music"
+build-mode = "apk"
+arch = "arm64-v8a"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
+uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
+enable-update-checks = false
+
+[Google-Photos]
+app-name = "Google-Photos"
+pkg-name = "com.google.android.apps.photos"
 patches-source = "RookieEnough/De-Vanced"
 rv-brand = "DeVanced"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
+build-mode = "apk"
+arch = "arm64-v8a"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
-enable-update-checks = true
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos"
+uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
+enable-update-checks = false
 
-[Twitter]
-patches-source = "crimera/piko"
-patches-version = "dev"
-rv-brand = "Piko"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
-included-patches = "'NewX: Restore Twitter branding'"
-enable-update-checks = true
+[Reddit]
+app-name = "Reddit"
+pkg-name = "com.reddit.frontpage"
+build-mode = "apk"
+arch = "all"
+dpi = "120-640dpi"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit"
+uptodown-dlurl = "https://reddit-official-app.en.uptodown.com/android"
+enable-update-checks = false
+
+[TikTok]
+app-name = "TikTok"
+pkg-name = "com.zhiliaoapp.musically"
+patches-source = "SysAdminDoc/HushFeed"
+rv-brand = "HushFeed"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly"
+uptodown-dlurl = "https://tiktok.en.uptodown.com/android"
+enable-update-checks = false
+
+[Instagram]
+app-name = "Instagram"
+pkg-name = "com.instagram.android"
+patches-source = "SysAdminDoc/HushGram"
+rv-brand = "HushGram"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/instagram/instagram-instagram"
+uptodown-dlurl = "https://instagram.en.uptodown.com/android"
+enable-update-checks = false
+
+[Discord]
+app-name = "Discord"
+pkg-name = "com.discord"
+patches-source = "VenusIsJaded/Venus-Patches"
+rv-brand = "Venus"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/discord-inc/discord-chat-for-gamers"
+uptodown-dlurl = "https://discord-chat-for-gamers.en.uptodown.com/android"
+enable-update-checks = false
+
+[Telegram]
+app-name = "Telegram"
+pkg-name = "org.telegram.messenger"
+patches-source = "SysAdminDoc/HushTelegram"
+rv-brand = "HushTelegram"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/telegram-fz-llc/telegram"
+uptodown-dlurl = "https://telegram.en.uptodown.com/android"
+enable-update-checks = false
+
+[Twitch]
+app-name = "Twitch"
+pkg-name = "tv.twitch.android.app"
+patches-source = "jordanwoodson/lurk-morphe-patches"
+rv-brand = "Lurk"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/twitch-interactive-inc/twitch"
+uptodown-dlurl = "https://twitch.en.uptodown.com/android"
+enable-update-checks = false
+
+[Strava]
+app-name = "Strava"
+pkg-name = "com.strava"
+patches-source = "RookieEnough/De-Vanced"
+rv-brand = "DeVanced"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/strava-inc/strava-running-and-cycling-gps"
+uptodown-dlurl = "https://strava.en.uptodown.com/android"
+enable-update-checks = false
+
+[AccuBattery]
+app-name = "AccuBattery"
+pkg-name = "com.digibites.accubattery"
+patches-source = "rushiforai/morphe-patches"
+rv-brand = "Morphe"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/digibites/accubattery"
+uptodown-dlurl = "https://accubattery.en.uptodown.com/android"
+enable-update-checks = false
+
+[Speedtest]
+app-name = "Speedtest"
+pkg-name = "org.zwanoo.android.speedtest"
+patches-source = "rushiforai/morphe-patches"
+rv-brand = "Morphe"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/ookla/speedtest-net"
+uptodown-dlurl = "https://speedtest.en.uptodown.com/android"
+enable-update-checks = false
+
+[CPU-Z]
+app-name = "CPU-Z"
+pkg-name = "com.cpuid.cpu_z"
+patches-source = "rushiforai/morphe-patches"
+rv-brand = "Morphe"
+build-mode = "apk"
+arch = "arm64-v8a"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/cpuid/cpu-z"
+uptodown-dlurl = "https://cpu-z.en.uptodown.com/android"
+enable-update-checks = false
+
+[SendFilesToTV]
+app-name = "SendFilesToTV"
+pkg-name = "com.yablio.sendfilestotv"
+patches-source = "rushiforai/morphe-patches"
+rv-brand = "Morphe"
+build-mode = "apk"
+arch = "arm64-v8a"
+uptodown-dlurl = "https://send-files-to-tv.en.uptodown.com/android"
+enable-update-checks = false
