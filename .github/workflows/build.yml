@@ -49,11 +49,24 @@ jobs:
           if [ -z "$TAG" ]; then TAG=0; fi
           echo "NEXT_VER_CODE=$((TAG + 1))" >> $GITHUB_OUTPUT
 
+      - name: Decode personal keystore
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then
+            echo "::error::KEYSTORE_B64 secret is missing!"
+            exit 1
+          fi
+          printf '%s' "$KEYSTORE_B64" | base64 -d > ks.keystore
+
       - name: Build modules/APKs
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN_ALT || secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ vars.REPO_ALT || github.repository }}
           NEXT_VER_CODE: ${{ steps.next_ver_code.outputs.NEXT_VER_CODE }}
+          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
+          KEY_PASS: ${{ secrets.KEY_PASS }}
+          KEYSTORE_ALIAS: ${{ secrets.KEYSTORE_ALIAS }}
         run: |
           CFG=config.toml
           if git checkout origin/update build.md; then
@@ -133,6 +146,10 @@ jobs:
           else
             echo "no changes!"
           fi
+
+      - name: Cleanup personal keystore
+        if: always()
+        run: rm -f ks.keystore
 
       - name: Report to Telegram
         env:
