@@ -25,8 +25,6 @@ Patches: jordanwoodson/lurk-morphe-patches/patches-1.25.1.mpp
 Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)
 
-Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
 
 Patches: rushiforai/morphe-patches/patches-1.23.1.mpp  
 [Changelog](https://github.com/rushiforai/morphe-patches/releases/tag/v1.23.1)
