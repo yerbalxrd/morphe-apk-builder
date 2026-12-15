@@ -572,8 +572,17 @@ patch_apk() {
 	fi
 
 	pr "$cmd"
-	if eval "$cmd"; then [ -f "$patched_apk" ]; else
-		rm "$patched_apk" 2>/dev/null || :
+	local patch_log="${TEMP_DIR}/patch_last.log"
+	if eval "$cmd" 2>&1 | tee "$patch_log"; then
+		if grep -q "Applying 0 patches" "$patch_log"; then
+			epr "0 patches applied! Refusing to emit unpatched stock APK."
+			rm -f "$patched_apk" "$patch_log" 2>/dev/null || :
+			return 1
+		fi
+		rm -f "$patch_log" 2>/dev/null || :
+		[ -f "$patched_apk" ]
+	else
+		rm -f "$patched_apk" "$patch_log" 2>/dev/null || :
 		return 1
 	fi
 }
