@@ -72,6 +72,7 @@ uptodown-dlurl = "https://instagram.en.uptodown.com/android"
 enable-update-checks = false
 
 [Discord]
+enabled = false
 app-name = "Discord"
 pkg-name = "com.discord"
 patches-source = "VenusIsJaded/Venus-Patches"
@@ -128,6 +129,7 @@ uptodown-dlurl = "https://accubattery.en.uptodown.com/android"
 enable-update-checks = false
 
 [Speedtest]
+enabled = false
 app-name = "Speedtest"
 pkg-name = "org.zwanoo.android.speedtest"
 patches-source = "rushiforai/morphe-patches"

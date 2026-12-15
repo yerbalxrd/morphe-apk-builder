@@ -698,6 +698,7 @@ build_rv() {
 		rm -rf "${stock_apk}-zip" || :
 		unzip -j "${stock_apk}.apkm" -d "${stock_apk}-zip" >/dev/null
 		local a="${stock_apk}-zip/base.apk"
+		[ -f "$a" ] || a="${stock_apk}-zip/${pkg_name}.apk"
 		if ! sig_op=$(check_sig "$a" "$pkg_name" 2>&1); then
 			epr "Not building $table, apk signature mismatch '$a': $sig_op"
 			return 0
