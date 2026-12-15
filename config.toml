@@ -74,12 +74,12 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-includin
 uptodown-dlurl = "https://tiktok.en.uptodown.com/android"
 enable-update-checks = false
 
-[Messenger-Clone]
-app-name = "Messenger-Hush"
+[Messenger]
+app-name = "Messenger"
 pkg-name = "com.facebook.orca"
 patches-source = "SysAdminDoc/HushMessenger"
 rv-brand = "HushMessenger"
-included-patches = "'Clone install under another package name' 'Install beside Meta apps'"
+included-patches = "'Install beside Meta apps'"
 excluded-patches = "'Auto reply'"
 patcher-args = "-f --continue-on-error"
 build-mode = "apk"
