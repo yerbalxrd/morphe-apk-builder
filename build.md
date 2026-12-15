@@ -38,5 +38,3 @@ Patches: SysAdminDoc/HushFeed/patches-0.88.0.mpp
 Patches: SysAdminDoc/HushGram/patches-0.0.25.mpp  
 [Changelog](https://github.com/SysAdminDoc/HushGram/releases/tag/v0.0.25)
 
-Patches: SysAdminDoc/HushMessenger/patches-0.33.0.mpp  
-[Changelog](https://github.com/SysAdminDoc/HushMessenger/releases/tag/v0.33.0)  
