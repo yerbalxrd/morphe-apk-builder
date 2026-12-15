@@ -164,9 +164,8 @@ enable-update-checks = false
 [Duolingo]
 app-name = "Duolingo"
 pkg-name = "com.duolingo"
-patches-source = "mich111discord/MightyMichs-Patches"
-rv-brand = "MightyMich"
-excluded-patches = "'MightyMich settings entry' 'MightyMich settings resources'"
+patches-source = "haigh-space/morphe-patches"
+rv-brand = "Morphe"
 build-mode = "apk"
 arch = "arm64-v8a"
 uptodown-dlurl = "https://duolingo.en.uptodown.com/android"
