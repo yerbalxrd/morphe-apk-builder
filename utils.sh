@@ -728,8 +728,10 @@ build_rv() {
 		branding_patch=""
 	fi
 
-	local microg_patch
-	microg_patch=$(grep "^Name: " <<<"$list_patches" | grep -i "gmscore\|microg" | head -1 || :) microg_patch=${microg_patch#*: }
+	local microg_patch=""
+	if [[ "$pkg_name" == com.google.android.* ]]; then
+		microg_patch=$(grep "^Name: " <<<"$list_patches" | grep -i "gmscore\|microg" | head -1 || :) microg_patch=${microg_patch#*: }
+	fi
 	if [ -n "$microg_patch" ] && [[ ${p_patcher_args[*]} =~ $microg_patch ]]; then
 		wpr "Cannot include/exclude microg patch as that's done by rvmm builder automatically."
 		p_patcher_args=("${p_patcher_args[@]//-[ei] ${microg_patch}/}")
