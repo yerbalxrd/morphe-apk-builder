@@ -26,4 +26,3 @@ Patches: SysAdminDoc/HushPinterest/patches-0.0.17.mpp
 Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp  
 Patches: SysAdminDoc/HushFeed/patches-0.88.0.mpp  
 Patches: jordanwoodson/lurk-morphe-patches/patches-1.25.1.mpp  
-Patches: crimera/piko/patches-3.13.0-dev.2.mpp      
