@@ -430,6 +430,7 @@ dl_apkmirror() {
 	local resp node app_table apkmname dlurl=""
 	apkmname=$($HTMLQ "h1.marginZero" --text <<<"$__APKMIRROR_RESP__")
 	apkmname="${apkmname,,}" apkmname="${apkmname// /-}" apkmname="${apkmname//[^a-z0-9-]/}"
+	apkmname=$(sed 's/--*/-/g; s/^-//; s/-$//' <<<"$apkmname")
 	local ver_slug="${version,,}"
 	ver_slug="${ver_slug//[^a-z0-9]/-}"
 	ver_slug=$(sed 's/--*/-/g; s/^-//; s/-$//' <<<"$ver_slug")

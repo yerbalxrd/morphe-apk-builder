@@ -226,7 +226,8 @@ patches-source = "hxreborn/morphe-patches"
 rv-brand = "Morphe"
 build-mode = "apk"
 arch = "arm64-v8a"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/alibaba-mobile/aliexpress"
+dpi = "120-640dpi"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/alibaba-mobile/aliexpress-shopping-app"
 uptodown-dlurl = "https://aliexpress.en.uptodown.com/android"
 enable-update-checks = false
 
