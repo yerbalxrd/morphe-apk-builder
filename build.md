@@ -1,3 +1,4 @@
+AliExpress: 8.180.6  
 Duolingo: 6.107.4  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
@@ -5,14 +6,16 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: haigh-space/morphe-patches/patches-1.14.0.mpp  
-[Changelog](https://github.com/haigh-space/morphe-patches/releases/tag/v1.14.0)
+Patches: haigh-space/morphe-patches/patches-1.14.1.mpp  
+[Changelog](https://github.com/haigh-space/morphe-patches/releases/tag/v1.14.1)
+
+Patches: hxreborn/morphe-patches/patches-1.108.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.108.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
 Patches: rushiforai/morphe-patches/patches-1.24.0.mpp  
-Patches: hxreborn/morphe-patches/patches-1.107.0.mpp  
 Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
 Patches: PrathxmOp/Prathxm-Patches/patches-1.22.0.mpp  
 Patches: crimera/piko/patches-3.13.0-dev.2.mpp  
@@ -20,4 +23,4 @@ Patches: SysAdminDoc/HushMessenger/patches-0.33.0.mpp
 Patches: SysAdminDoc/HushPinterest/patches-0.0.17.mpp  
 Patches: MorpheApp/morphe-patches/patches-2.6.0.mpp  
 Patches: SysAdminDoc/HushFeed/patches-0.88.0.mpp  
-Patches: jordanwoodson/lurk-morphe-patches/patches-1.25.1.mpp      
+Patches: jordanwoodson/lurk-morphe-patches/patches-1.25.1.mpp        
